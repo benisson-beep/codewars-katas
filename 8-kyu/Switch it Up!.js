@@ -41,3 +41,10 @@ switch(number){
         
 }
 }
+
+
+
+//another way to do it
+function switchItUp(n){
+return ["one","rhe","one","rhe","one","rhe","one","rhe","one","rhe"][7]
+} 
